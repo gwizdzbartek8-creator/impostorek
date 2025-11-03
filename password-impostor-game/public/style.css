@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+#container {
+  background: rgba(0,0,0,0.75);
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Formularze tworzenia i dołączania */
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.form-row input,
+.form-row button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* Przyciski */
+button {
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Lista graczy */
+#playersList {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+#playersList li {
+  background: rgba(255,255,255,0.1);
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Przyciski w lobby */
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Odliczanie */
+#countdown {
+  font-size: 2em;
+  margin: 15px 0;
+  animation: pulse 1s infinite;
+}
+
+/* Rola gracza */
+#roleDisplay {
+  margin-top: 20px;
+  font-size: 1.5em;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* Animacja pulsowania */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Responsywność mobilna */
+@media (max-width: 500px) {
+  .form-row {
+    flex-direction: column;
+  }
+  .buttons {
+    flex-direction: column;
+  }
+}

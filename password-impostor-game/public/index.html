@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impostor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+  <h1>Impostor</h1>
+
+  <div id="menu">
+    <div class="form-row">
+      <input id="nick" placeholder="Twój nick">
+      <button id="createBtn">Stwórz lobby</button>
+    </div>
+
+    <div class="form-row">
+      <input id="roomCode" placeholder="Kod pokoju">
+      <button id="joinBtn">Dołącz do pokoju</button>
+    </div>
+  </div>
+
+  <div id="lobby" style="display:none;">
+    <h2>Lobby <span id="roomDisplay"></span></h2>
+    <ul id="playersList"></ul>
+    <div class="buttons">
+      <button id="readyBtn">Gotowy</button>
+      <button id="resetBtn" style="display:none;">Reset gry</button>
+    </div>
+    <div id="countdown"></div>
+    <div id="roleDisplay"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

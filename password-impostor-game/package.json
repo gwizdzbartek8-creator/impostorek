@@ -1,0 +1,16 @@
+{
+  "name": "impostor-game",
+  "version": "1.0.0",
+  "description": "Gra Impostor multiplayer w przeglądarce",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "ws": "^8.15.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
